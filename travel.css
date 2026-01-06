@@ -1,0 +1,164 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Open+Sans&display=swap');
+
+.heading {
+    font-family: 'Pacifico', cursive;
+    font-size: 36px;
+}
+
+.heading p {
+    font-family: 'Pacifico', sans-serif;
+    font-size: 18px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #E8EAF6;
+}
+
+header {
+  background-color: #3F51B5;
+  color: white;
+  padding: 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+main {
+  padding: 20px;
+}
+
+form {
+  background-color: #C5CAE9;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+h2 {
+  background-color: #7986CB;
+  color: white;
+  padding: 10px;
+  margin: -20px -20px 20px -20px;
+  font-size: 18px;
+  font-weight: normal;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.form-row .form-group {
+  width: 48%;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input[type="text"], textarea, select {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #9FA8DA;
+  border-radius: 3px;
+}
+
+input[type="radio"], input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+.accept-license {
+  background-color: #9FA8DA;
+  padding: 10px;
+  margin: 15px 0;
+}
+
+.form-actions {
+  margin-top: 20px;
+}
+
+input[type="submit"], input[type="reset"] {
+  background-color: #E91E63 !important;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-right: 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.3s ease;
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+input[type="reset"] {
+  background-color: #9FA8DA;
+}
+
+input[type="color"] {
+  width: 50px;
+  height: 25px;
+  padding: 0;
+  border: none;
+}
+
+input[type="date"], input[type="time"] {
+  width: auto;
+}
+
+.section-2, .section-3 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.continent, .sec-3-block-1 {
+  flex-grow: 0.5;
+  display: flex;
+  flex-direction: column;
+}
+.sec-3-block-1 {
+  flex-grow: 0.412;
+}
+
+.continent-2-input-block {
+  display: inline-flex;
+}
+
+.continent-2 {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid black;
+  padding: 10px;
+  /* width: -webkit-fill-available; */
+  width: 38%;
+}
+
+.accept-license {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+
+}
+
+.form-divider {
+  margin: 15px 0;
+  border: 0;
+  border-top: 1px solid black;
+}

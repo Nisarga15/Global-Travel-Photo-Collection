@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Share Your Travels</title>
+    <link rel="stylesheet" href="travel.css" />
+  </head>
+  <body>
+    <header class="heading">
+      <h1>Share Your Travels</h1>
+      <p>let us know where you've been</p>
+    </header>
+    <main>
+      <form method="post">
+        <h2>PHOTO DETAILS</h2>
+        <div class="form-group">
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" required />
+        </div>
+        <div class="form-group">
+          <label for="description">Description</label>
+          <textarea id="description" name="description" rows="3"></textarea>
+        </div>
+        <div class="section-2">
+          <div class="form-row continent">
+            <div class="form-group">
+              <label for="continent">Continent</label>
+              <select id="continent" name="continent">
+                <option value="north_america">North America</option>
+                <option value="asia">Asia</option>
+                <option value="europe">Europe</option>
+                <!-- Add other options -->
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="country">Country</label>
+              <select id="country" name="country">
+                <option value="canada">Canada</option>
+                <!-- Add other options -->
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="city">City</label>
+              <input type="text" id="city" name="city" />
+            </div>
+          </div>
+          <!-- </div> -->
+          <div class="form-row continent-2">
+            <div class="form-group">
+              <label>Copyright?</label>
+              <div class="continent-2-input-block">
+                <input
+                  type="radio"
+                  id="all_rights"
+                  name="copyright"
+                  value="all_rights_reserved"
+                />
+                <label for="all_rights">All rights reserved</label>
+              </div>
+              <div class="continent-2-input-block">
+                <input
+                  type="radio"
+                  id="creative_commons"
+                  name="copyright"
+                  value="creative_commons"
+                />
+                <label for="creative_commons">Creative Commons</label>
+              </div>
+            </div>
+            <hr class="form-divider" />
+            <div class="form-group">
+              <label>Creative Commons Types</label>
+              <div class="continent-2-input-block">
+                <input
+                  type="checkbox"
+                  id="attribution"
+                  name="cc_type[]"
+                  value="attribution"
+                />
+                <label for="attribution">Attribution</label>
+              </div>
+              <div class="continent-2-input-block">
+                <input
+                  type="checkbox"
+                  id="noncommercial"
+                  name="cc_type[]"
+                  value="noncommercial"
+                />
+                <label for="noncommercial">Noncommercial</label>
+              </div>
+              <div class="continent-2-input-block">
+                <input
+                  type="checkbox"
+                  id="no_derivative"
+                  name="cc_type[]"
+                  value="no_derivative_works"
+                />
+                <label for="no_derivative">No Derivative Works</label>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="form-group accept-license">
+          <label for="accept">I accept the software license</label>
+          <input type="checkbox" id="accept" name="accept" required />
+        </div>
+        <div class="section-3">
+          <div class="form-row sec-3-block-1">
+            <div class="form-group">
+              <label for="rate">Rate this photo:</label>
+              <input type="number" id="rate" name="rate" min="1" max="5" />
+            </div>
+            <div class="form-group">
+              <label for="color">Color Collection:</label>
+              <input type="color" id="color" name="color" />
+            </div>
+          </div>
+          <div class="form-row continent-2">
+            <div class=".continent-2-input-block">
+              <label for="date">Date Taken:</label>
+              <input type="date" id="date" name="date" />
+            </div>
+            <div class=".continent-2-input-block">
+              <label for="time">Time Taken:</label>
+              <input type="time" id="time" name="time" />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group accept-license">
+          <input type="submit" value="Submit" />
+          <input type="reset" value="Clear Form" />
+        </div>
+      </form>
+    </main>
+  </body>
+</html>
